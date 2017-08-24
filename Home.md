@@ -1,0 +1,3 @@
+- Projeto desenvolvinto na IDE Intellij
+- Java 8
+- SpringBoot
